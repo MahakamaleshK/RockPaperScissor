@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="rockpapersissor.css" />
+  <script src="rockpapersissor.js" defer></script>
+  <style>
+    * {
+      margin: 0;
+      box-sizing: border-box;
+      padding: 0;
+      color: white;
+    }
+
+    .outer_container {
+      background-color: #192444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      width: 100vw;
+    }
+
+    .container {
+      position: relative;
+      width: 540px;
+      height: 540px;
+    }
+
+    .container img.outerimage {
+      position: absolute;
+      height: 63px;
+      transform: translate(-50%, -50%);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lizard {
+      bottom: 10.8%;
+      left: 30.8%;
+    }
+
+    .paper {
+      top: 42.5%;
+      right: 11.15%;
+    }
+
+    .rock {
+      bottom: 11.5%;
+      right: 21.3%;
+    }
+
+    .scissor {
+      top: 19%;
+      left: 48.6%;
+
+    }
+
+    .spock {
+      top: 42.5%;
+      left: 19.5%;
+    }
+
+    .outerimage:hover {
+      filter: brightness(2);
+    }
+
+    .outerimage:active {
+      transform: translate(-50%, -50%) scale(0.95);
+      filter: contrast(1.5);
+    }
+
+    .information {
+      height: 300px;
+      width: 300px;
+      /* background-color: beige; */
+    }
+
+    .score {
+      height: 300px;
+      width: 300px;
+      /* background-color: wheat; */
+    }
+
+    p {
+      font-size: 25px;
+      line-height: 50px;
+    }
+    
+
+    button {
+      display: none;
+      cursor: pointer;
+      margin-left: 200px;
+      padding: 15px 20px;
+      background-color: yellow;
+      color: black;
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    h1 {
+      line-height: 50px;
+      margin-left: 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="outer_container">
+    <div class="information">
+      <p id="player1"></p>
+      <p id="computer"></p>
+      <p id="result"></p>
+    </div>
+    <div class="container">
+      <div class="innerimage">
+        <img src="images/rockpapaerscissor.png">
+      </div>
+      <img src="images/icon-rock.svg" class="rock outerimage" id="rock" data-item-id="1" data-item-name="rock">
+      <img src="images/icon-paper.svg" class="paper outerimage" id="paper" data-item-id="2" data-item-name="paper">
+      <img src="images/icon-scissors.svg" class="scissor outerimage" id="scissor" data-item-id="3" data-item-name="scissor">
+      <img src="images/icon-lizard.svg" class="lizard outerimage" id="lizard" data-item-id="4" data-item-name="lizard">
+      <img src="images/icon-spock.svg" class="spock outerimage" id="spock" data-item-id="5" data-item-name="spock">
+    </div>
+    <div class="score">
+      <h1 id="score"></h1>
+      <h1 id="winner"></h1>
+      <button id="restart">Restart</button>
+    </div>
+  </div>
+</body>
+
+</html>

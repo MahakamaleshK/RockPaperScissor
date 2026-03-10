@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body {
+    background-color: #192444;
+
+}
+
+h1 {
+    line-height: 50px;
+    margin-left: 50px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.lizard {
+    position: absolute;
+    bottom: 33.6%;
+    left: 42.5%;
+    height: 63px;
+}
+
+.paper {
+    position: absolute;
+    top: 43.8%;
+    right: 40.05%;
+    height: 63px;
+}
+
+.rock {
+    position: absolute;
+    bottom: 33.3%;
+    right: 43.5%;
+    height: 61px;
+}
+
+.scissor {
+    position: absolute;
+    top: 32%;
+    left: 48%;
+    height: 62.5px;
+}
+
+.spock {
+    position: absolute;
+    top: 43.5%;
+    left: 39.8%;
+    height: 63px;
+}
+
+.outerimage:hover {
+    filter: brightness(2);
+}
+
+p:last-child{
+    color: yellow;
+}
+
+
+body div div:last-child img:active {
+    transform: scale(0.95);
+    filter: contrast(1.5);
+}
+
+body div div:first-child img {
+    height: 540px;
+}
